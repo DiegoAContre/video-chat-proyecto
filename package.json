@@ -1,0 +1,33 @@
+{
+  "name": "video-chat-proyecto",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistema de video-chat para defensas de tesis (UVM) en Bun + TypeScript",
+  "scripts": {
+    "dev": "bun --hot src/server/index.ts",
+    "start": "NODE_ENV=production bun src/server/index.ts",
+    "build": "bun build --target=bun --production --outdir=dist src/server/index.ts && cp -r public dist/public",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "db:setup": "bun src/server/setup-db.ts",
+    "db:setup:test": "bun src/server/setup-db.ts --test"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "bootstrap": "^5.3.9",
+    "mysql2": "^3.27.0",
+    "peerjs": "^1.5.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sweetalert2": "^11.27.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}
